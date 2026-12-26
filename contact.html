@@ -1,0 +1,43 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Contact Us | Lucky Charm</title>
+<meta name="description" content="Contact Lucky Charm on WhatsApp or Instagram.">
+<meta name="theme-color" content="#ED0278">
+<link rel="icon" href="assets/images/logo/logo-256.jpg">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Dancing+Script:wght@600&family=Fraunces:ital,opsz,wght@0,9..144,600;0,9..144,700;1,9..144,600&family=Nunito:wght@400;600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/style.css">
+<script>
+/* mark JS as available; decide (before first paint) whether to play the first-visit intro */
+(function(){var d=document.documentElement;d.classList.add("js");
+try{if(d.hasAttribute("data-home")&&!sessionStorage.getItem("lc-intro-seen")&&!matchMedia("(prefers-reduced-motion: reduce)").matches){d.classList.add("intro-active");sessionStorage.setItem("lc-intro-seen","1");}}catch(e){}})();
+</script>
+</head>
+<body data-nav="contact" data-page="contact">
+<a class="skip-link" href="#main">Skip to content</a>
+<header id="site-header"><noscript><nav style="padding:16px;text-align:center"><a href="index.html">Home</a> · <a href="about.html">About Us</a> · <a href="products.html">Products</a> · <a href="collections.html">Collections</a> · <a href="gallery.html">Gallery</a> · <a href="our-team.html">Our Team</a> · <a href="contact.html">Contact Us</a></nav></noscript></header>
+<main id="main">
+<section class="page-hero"><div class="container">
+  <p class="eyebrow reveal">Contact Us</p>
+  <h1 class="reveal" style="--d:.06s">Get in Touch</h1>
+  <p class="lead reveal" style="--d:.12s">We would love to hear from you. Message us on WhatsApp or Instagram.</p>
+</div></section>
+<section class="section" style="padding-top:clamp(24px,4vw,48px)">
+  <div class="container">
+    <div class="contact-grid">
+      <div class="contact-card reveal"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M3 21l1.600-4.700A8.500 8.500 0 1112 20.500a8.400 8.400 0 01-4.100-1.100L3 21z"/><path d="M9 8.500c0 3.500 3 6.500 6.500 6.500l1-1.500-2-1-1 .8c-1-.4-1.900-1.300-2.300-2.300l.8-1-1-2L9 8.500z"/></svg><h2>WhatsApp</h2><p class="value" data-phone></p><p>Chat with us on WhatsApp to ask about our jewellery.</p><a class="btn btn--primary" href="#" data-phone-link>Chat on WhatsApp</a></div>
+      <div class="contact-card reveal" style="--d:.1s"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.500" cy="6.500" r="1" fill="currentColor" stroke="none"/></svg><h2>Instagram</h2><p class="value" data-ig-handle></p><p>Open our Instagram profile and tap <strong>Message</strong> to chat with us.</p><a class="btn btn--primary" href="#" data-ig>Open Instagram</a></div>
+    </div>
+  </div>
+</section>
+</main>
+<footer id="site-footer"></footer>
+<script src="js/config.js"></script>
+<script src="js/products.js"></script>
+<script src="js/site.js"></script>
+</body>
+</html>
